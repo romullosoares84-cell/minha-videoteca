@@ -1,0 +1,15 @@
+#EXTM3U
+# Minha Videoteca - estrutura inicial para IBO Player Pro
+# Este arquivo ainda nao contem filmes ou links de streaming validos.
+# Adicione somente URLs diretas de videos com permissao de distribuicao.
+
+#EXTINF:-1 group-title="Comédia",Exemplo - substituir por filme autorizado
+# COLOQUE_AQUI_UMA_URL_DIRETA_DE_VIDEO
+
+# Categorias planejadas:
+# Comédia
+# Terror
+# Ação
+# Romance
+# Ficção científica
+# Infantil
